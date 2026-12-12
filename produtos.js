@@ -105,6 +105,7 @@ window.PRODUTOS = [
   "avaliacao": 4.8,
   "vendidos": "+1.000",
   "categoria": "Moda",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_854857-MLB123302505297_122026-F.jpg",
   "link": "https://meli.la/1eEqxDf"
  },
  {
